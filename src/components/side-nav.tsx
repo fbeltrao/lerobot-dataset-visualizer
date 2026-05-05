@@ -89,7 +89,7 @@ const Sidebar: React.FC<SidebarProps> = ({
             const active = episode === episodeId;
             const itemClass = `group flex items-center justify-between gap-2 px-2 py-1 rounded-md text-xs tabular transition-colors ${
               active
-                ? "bg-cyan-400/10 text-cyan-300"
+                ? "bg-orange-400/10 text-orange-300"
                 : "text-slate-300 hover:bg-white/5"
             }`;
             return (

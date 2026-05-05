@@ -89,7 +89,7 @@ export const DataRecharts = React.memo(
               onClick={() => setExpanded((v) => !v)}
               className={`text-xs px-2.5 py-1 rounded transition-colors flex items-center gap-1.5 ${
                 expanded
-                  ? "bg-cyan-400/15 text-cyan-300 border border-cyan-400/40"
+                  ? "bg-orange-400/15 text-orange-300 border border-orange-400/40"
                   : "bg-[var(--surface-1)]/60 text-slate-400 hover:text-slate-200 border border-white/10/50"
               }`}
             >

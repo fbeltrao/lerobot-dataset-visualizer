@@ -248,7 +248,7 @@ function HomeInner() {
                         type="button"
                         className={`w-full text-left px-4 py-2.5 text-sm transition-colors ${
                           i === activeIndex
-                            ? "bg-cyan-500 text-white"
+                            ? "bg-orange-500 text-white"
                             : "text-slate-200 hover:bg-white/10"
                         }`}
                         onMouseDown={(e) => {
@@ -274,7 +274,7 @@ function HomeInner() {
 
           <button
             type="submit"
-            className="px-5 py-2.5 rounded-md bg-cyan-500 text-white font-semibold text-base hover:bg-cyan-400 active:scale-95 transition-all shadow-md flex items-center gap-2"
+            className="px-5 py-2.5 rounded-md bg-orange-500 text-white font-semibold text-base hover:bg-orange-400 active:scale-95 transition-all shadow-md flex items-center gap-2"
           >
             Go
             <kbd className="text-xs font-mono bg-white/20 rounded px-1 py-0.5 leading-tight">
@@ -297,7 +297,7 @@ function HomeInner() {
               <button
                 key={ds}
                 type="button"
-                className="px-3 py-1.5 rounded-full border border-white/20 text-sm text-cyan-200/80 hover:border-cyan-400 hover:text-white hover:bg-cyan-500/15 active:scale-95 transition-all backdrop-blur-sm"
+                className="px-3 py-1.5 rounded-full border border-white/20 text-sm text-orange-200/80 hover:border-orange-400 hover:text-white hover:bg-orange-500/15 active:scale-95 transition-all backdrop-blur-sm"
                 onClick={() => navigate(ds)}
               >
                 {ds}
@@ -309,7 +309,7 @@ function HomeInner() {
         {/* Explore CTA */}
         <Link
           href="/explore"
-          className="inline-flex items-center gap-2 px-6 py-3 mt-8 rounded-md bg-cyan-500/90 backdrop-blur-sm text-white font-semibold text-lg shadow-lg hover:bg-cyan-400 active:scale-95 transition-all"
+          className="inline-flex items-center gap-2 px-6 py-3 mt-8 rounded-md bg-orange-500/90 backdrop-blur-sm text-white font-semibold text-lg shadow-lg hover:bg-orange-400 active:scale-95 transition-all"
         >
           Explore Open Datasets
           <svg

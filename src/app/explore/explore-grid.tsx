@@ -92,7 +92,7 @@ export default function ExploreGrid({
         )}
         {currentPage < totalPages && (
           <button
-            className="px-4 py-2 rounded-md bg-cyan-400/10 border border-cyan-400/30 text-cyan-300 text-sm hover:bg-cyan-400/15 transition-colors"
+            className="px-4 py-2 rounded-md bg-orange-400/10 border border-orange-400/30 text-orange-300 text-sm hover:bg-orange-400/15 transition-colors"
             onClick={() => {
               const params = new URLSearchParams(window.location.search);
               params.set("p", (currentPage + 1).toString());

@@ -17,10 +17,10 @@
   --text-muted: #9aa3b5;
   --text-faint: #5b6274;
 
-  /* single accent (cyan). Orange is reserved for destructive. */
-  --accent: #38bdf8;
-  --accent-soft: rgba(56, 189, 248, 0.18);
-  --accent-ring: rgba(56, 189, 248, 0.55);
+  /* single accent (orange) for primary interactive controls. */
+  --accent: #fb923c;
+  --accent-soft: rgba(251, 146, 60, 0.18);
+  --accent-ring: rgba(251, 146, 60, 0.55);
 
   --radius: 6px;
 }

@@ -101,14 +101,14 @@ function TabButton({
       onClick={onClick}
       title={title}
       className={`relative px-5 py-3 text-xs font-medium tracking-wide uppercase transition-colors ${
-        active ? "text-cyan-300" : "text-slate-400 hover:text-slate-100"
+        active ? "text-orange-300" : "text-slate-400 hover:text-slate-100"
       }`}
     >
       {label}
       <span
         className={`pointer-events-none absolute bottom-0 left-3 right-3 h-px transition-all ${
           active
-            ? "bg-cyan-400 shadow-[0_0_8px_rgba(56,189,248,0.55)]"
+            ? "bg-orange-400 shadow-[0_0_8px_rgba(251,146,60,0.55)]"
             : "bg-transparent"
         }`}
       />
