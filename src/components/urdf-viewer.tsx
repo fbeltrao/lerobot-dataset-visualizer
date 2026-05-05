@@ -1071,7 +1071,7 @@ export default function URDFViewer({
                     onClick={() => setSelectedGroup(name)}
                     className={`px-2 py-1 text-xs rounded transition-colors ${
                       selectedGroup === name
-                        ? "bg-cyan-500 text-white"
+                        ? "bg-orange-500 text-white"
                         : "bg-white/5 text-slate-300 hover:bg-white/5"
                     }`}
                   >
